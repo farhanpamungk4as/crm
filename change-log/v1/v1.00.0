@@ -1,0 +1,39 @@
+# Release Notes v1.00.0
+
+## Fitur Utama
+- **Dashboard**: Halaman utama dengan ringkasan aktivitas dan statistik
+- **Manajemen Customer**: Registrasi, grup customer, dan data customer lengkap
+- **Manajemen Employee**: Data karyawan, role, dan user management
+- **Sales Management**: Sales Invoice, Sales Person, Quotation, Pricelist, dan Return Request
+- **Inventory Management**: Item, Item Price, Item Summary Balance, dan Unit of Measure (UOM)
+- **Finance**: Bank, Bank Account, E-Cash, dan Sales Taxes & Charges
+- **Operational**: PJP (Planned Journey Plan), PJP Call, Address, Branch, Division
+- **System Features**: Activity Log, Integration Log, Data Import, Settings
+- **Authentication**: Login dan API Key management
+- **UI/UX**: Theme Toggle (Light/Dark mode), Editable Tables, Filters, Modals, dan Sidebar Navigation
+
+## Komponen UI
+- Action Dropdown
+- Column Selector
+- Editable Table Advanced
+- Filter Popover
+- Form Modal
+- JSON Viewer
+- Main Layout dengan Navbar dan Footer
+
+## Integrasi
+- Axios untuk API calls
+- React Query untuk state management
+- Tailwind CSS untuk styling
+- Vite sebagai build tool
+
+## Perbaikan Bug
+- Error handling pada login
+- Validasi form di berbagai modul
+- Optimasi performa tabel dan filter
+
+## Lainnya
+- Setup Docker untuk deployment
+- Konfigurasi Nginx
+- ESLint dan TypeScript setup
+- Dokumentasi theme dan usage guide

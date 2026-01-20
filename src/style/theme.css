@@ -1,0 +1,875 @@
+/* Enhanced Theme CSS Variables */
+
+:root {
+  /* ========== Background Colors ========== */
+  --theme-bg-primary: #f9fafb;      /* Main background */
+  --theme-bg-secondary: #ffffff;    /* Cards, panels */
+  --theme-bg-tertiary: #f3f4f6;     /* Subtle backgrounds */
+  --theme-bg-card: #ffffff;         /* Card backgrounds */
+  --theme-bg-hover: #f3f4f6;        /* Hover states */
+  --theme-bg-active: #e5e7eb;       /* Active states */
+  --theme-bg-sidebar: #ffffff;      /* Sidebar background */
+
+  /* ========== Text Colors ========== */
+  --theme-text-primary: #111827;    /* Main text */
+  --theme-text-secondary: #6b7280;  /* Secondary text */
+  --theme-text-tertiary: #9ca3af;   /* Tertiary text */
+  --theme-text-muted: #d1d5db;      /* Muted text */
+  --theme-text-inverse: #ffffff;    /* Text on dark backgrounds */
+
+  /* ========== Border Colors ========== */
+  --theme-border-primary: #e5e7eb;
+  --theme-border-secondary: #d1d5db;
+  --theme-border-focus: #10b981;    /* Focus states */
+
+  /* ========== Interactive States ========== */
+  --theme-hover-bg: #f3f4f6;
+  --theme-hover-border: #d1d5db;
+  --theme-active-bg: #e5e7eb;
+
+  /* ========== Shadows ========== */
+  --theme-shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --theme-shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --theme-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  --theme-shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+
+  /* ========== Neutral Shades ========== */
+  --theme-neutral-50: #fafafa;
+  --theme-neutral-100: #f5f5f5;
+  --theme-neutral-200: #e5e5e5;
+  --theme-neutral-300: #d4d4d4;
+  --theme-neutral-400: #a3a3a3;
+  --theme-neutral-500: #737373;
+  --theme-neutral-600: #525252;
+  --theme-neutral-700: #404040;
+  --theme-neutral-800: #262626;
+  --theme-neutral-900: #171717;
+
+  /* ========== Gray Shades ========== */
+  --theme-gray-50: #f9fafb;
+  --theme-gray-100: #f3f4f6;
+  --theme-gray-200: #e5e7eb;
+  --theme-gray-300: #d1d5db;
+  --theme-gray-400: #9ca3af;
+  --theme-gray-500: #6b7280;
+  --theme-gray-600: #4b5563;
+  --theme-gray-700: #374151;
+  --theme-gray-800: #1f2937;
+  --theme-gray-900: #111827;
+
+  /* ========== Accent Colors (tidak berubah di dark mode) ========== */
+  --theme-emerald-50: #ecfdf5;
+  --theme-emerald-400: #34d399;
+  --theme-emerald-500: #10b981;
+  --theme-emerald-600: #059669;
+  --theme-emerald-900: #064e3b;
+  --theme-blue-500: #3b82f6;
+  --theme-indigo-500: #6366f1;
+
+  --theme-red-100: #fee2e2;
+  --theme-red-500: #ef4444;
+  --theme-red-600: #dc2626;
+
+  --theme-yellow-400: #fbbf24;
+  --theme-yellow-500: #f59e0b;
+
+  --theme-cyan-400: #22d3ee;
+  --theme-cyan-500: #06b6d4;
+
+  --theme-teal-500: #14b8a6;
+  --theme-teal-600: #0d9488;
+
+  --theme-sky-500: #0ea5e9;
+}
+
+/* ========== SEPIA THEME (REVISED - DARKER & MORE COMFORTABLE) ========== */
+.sepia {
+  /* ========== Background Colors (Darker Sepia - Reading Mode) ========== */
+  --theme-bg-primary: #e8dcc8;      /* Krem lebih gelap, bukan putih */
+  --theme-bg-secondary: #f0e6d6;    /* Card/panel - sedikit lebih terang dari primary */
+  --theme-bg-tertiary: #ddd2bf;     /* Subtle areas - lebih gelap */
+  --theme-bg-card: #f0e6d6;         /* Card backgrounds */
+  --theme-bg-hover: #e3d7c3;        /* Hover - kontras lebih jelas */
+  --theme-bg-active: #d6c9b3;       /* Active - lebih gelap lagi */
+  --theme-bg-sidebar: #ded3c0;      /* Sidebar - matching dengan bg */
+
+  /* ========== Text Colors (High Contrast Browns) ========== */
+  --theme-text-primary: #2d2416;    /* Dark brown - kontras tinggi */
+  --theme-text-secondary: #5a4a3a;  /* Medium brown - readable */
+  --theme-text-tertiary: #7d6e5e;   /* Light brown */
+  --theme-text-muted: #9d8f7f;      /* Muted brown */
+  --theme-text-inverse: #e8dcc8;    /* Inverse text */
+
+  /* ========== Border Colors (Visible but soft) ========== */
+  --theme-border-primary: #c7b8a1;  /* Border lebih terlihat */
+  --theme-border-secondary: #b8a890;
+  --theme-border-focus: #8b6f47;    /* Warm brown focus - lebih gelap */
+
+  /* ========== Interactive States (Clear feedback) ========== */
+  --theme-hover-bg: #e3d7c3;
+  --theme-hover-border: #b8a890;
+  --theme-active-bg: #d6c9b3;
+
+  /* ========== Shadows (Subtle depth) ========== */
+  --theme-shadow-sm: 0 1px 2px 0 rgba(45, 36, 22, 0.12);
+  --theme-shadow-md: 0 4px 6px -1px rgba(45, 36, 22, 0.15);
+  --theme-shadow-lg: 0 10px 15px -3px rgba(45, 36, 22, 0.18);
+  --theme-shadow-xl: 0 20px 25px -5px rgba(45, 36, 22, 0.22);
+
+  /* ========== Accent Colors (Muted but visible) ========== */
+  --theme-emerald-500: #7d6344;     /* Muted brown - main action */
+  --theme-emerald-600: #6b5438;
+  --theme-red-500: #b85c52;         /* Muted terracotta */
+  --theme-yellow-500: #c8a05d;      /* Golden brown */
+  --theme-cyan-500: #6b8189;        /* Muted slate */
+  --theme-teal-500: #5d7a6c;
+  --theme-sky-500: #5c6b7d;         /* Muted blue-gray */
+
+  /* ========== Glow Effects (Softer) ========== */
+  --theme-glow-emerald: 0 0 0 3px rgba(125, 99, 68, 0.25);
+  --theme-glow-focus: 0 0 0 3px rgba(139, 111, 71, 0.3);
+}
+
+.dark {
+  /* ========== Background Colors (GitHub Dark Style) ========== */
+  --theme-bg-primary: #0d1117;      /* Main background - GitHub dark */
+  --theme-bg-secondary: #161b22;    /* Panels, modals */
+  --theme-bg-tertiary: #21262d;     /* Subtle contrast areas */
+  --theme-bg-card: #161b22;         /* Cards */
+  --theme-bg-hover: #1c2128;        /* Hover */
+  --theme-bg-active: #22272e;       /* Active */
+  --theme-bg-sidebar: #010409;      /* Sidebar - darker */
+
+  /* ========== Text Colors (GitHub Style) ========== */
+  --theme-text-primary: #e6edf3;    /* Bright text */
+  --theme-text-secondary: #8b949e;  /* Muted gray */
+  --theme-text-tertiary: #6e7681;   /* Subtle text */
+  --theme-text-muted: #484f58;      /* Very muted */
+  --theme-text-inverse: #0d1117;
+
+  /* ========== Border Colors (GitHub Style) ========== */
+  --theme-border-primary: #30363d;  /* Subtle border */
+  --theme-border-secondary: #21262d;
+  --theme-border-focus: #1f6feb;    /* GitHub blue focus */
+
+  /* ========== Interactive States ========== */
+  --theme-hover-bg: #1c2128;
+  --theme-hover-border: #8b949e;
+  --theme-active-bg: #22272e;
+
+  /* ========== Shadows (subtle, GitHub-like) ========== */
+  --theme-shadow-sm: 0 0 transparent, 0 0 transparent, 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24);
+  --theme-shadow-md: 0 0 transparent, 0 0 transparent, 0 3px 6px rgba(0, 0, 0, 0.15), 0 2px 4px rgba(0, 0, 0, 0.12);
+  --theme-shadow-lg: 0 0 transparent, 0 0 transparent, 0 10px 20px rgba(0, 0, 0, 0.15), 0 3px 6px rgba(0, 0, 0, 0.10);
+  --theme-shadow-xl: 0 0 transparent, 0 0 transparent, 0 15px 25px rgba(0, 0, 0, 0.15), 0 5px 10px rgba(0, 0, 0, 0.05);
+
+  /* ========== Accent Colors (GitHub-inspired) ========== */
+  --theme-emerald-500: #3fb950;     /* GitHub green */
+  --theme-emerald-600: #2ea043;
+  --theme-red-500: #f85149;         /* GitHub red */
+  --theme-yellow-500: #d29922;      /* GitHub yellow */
+  --theme-cyan-500: #79c0ff;        /* GitHub blue */
+  --theme-teal-500: #56d364;
+  --theme-sky-500: #1f6feb;         /* GitHub primary blue */
+
+  /* ========== Optional Glow Effects (GitHub style) ========== */
+  --theme-glow-emerald: 0 0 0 3px rgba(63, 185, 80, 0.3);
+  --theme-glow-focus: 0 0 0 3px rgba(31, 111, 235, 0.3);
+}
+
+/* Tambahan efek glow untuk interaksi */
+.theme-button:hover,
+.theme-input:focus {
+  box-shadow: var(--theme-glow-emerald);
+  border-color: var(--theme-border-focus);
+}
+
+.theme-input:focus {
+  outline: none;
+  box-shadow: var(--theme-glow-focus);
+}
+
+
+/* ========== Utility Classes untuk Theme ========== */
+
+/* Background utilities */
+.theme-bg-primary {
+  background-color: var(--theme-bg-primary);
+}
+
+.theme-bg-secondary {
+  background-color: var(--theme-bg-secondary);
+}
+
+.theme-bg-tertiary {
+  background-color: var(--theme-bg-tertiary);
+}
+
+.theme-bg-card {
+  background-color: var(--theme-bg-card);
+}
+
+.theme-bg-sidebar {
+  background-color: var(--theme-bg-sidebar);
+}
+
+/* Text utilities */
+.theme-text-primary {
+  color: var(--theme-text-primary);
+}
+
+.theme-text-secondary {
+  color: var(--theme-text-secondary);
+}
+
+.theme-text-tertiary {
+  color: var(--theme-text-tertiary);
+}
+
+.theme-text-muted {
+  color: var(--theme-text-muted);
+}
+
+/* Border utilities */
+.theme-border {
+  border-color: var(--theme-border-primary);
+}
+
+.theme-border-secondary {
+  border-color: var(--theme-border-secondary);
+}
+
+/* Interactive state utilities */
+.theme-hover:hover {
+  background-color: var(--theme-hover-bg);
+}
+
+.theme-hover-border:hover {
+  border-color: var(--theme-hover-border);
+}
+
+.theme-active:active {
+  background-color: var(--theme-active-bg);
+}
+
+/* Shadow utilities */
+.theme-shadow-sm {
+  box-shadow: var(--theme-shadow-sm);
+}
+
+.theme-shadow-md {
+  box-shadow: var(--theme-shadow-md);
+}
+
+.theme-shadow-lg {
+  box-shadow: var(--theme-shadow-lg);
+}
+
+.theme-shadow-xl {
+  box-shadow: var(--theme-shadow-xl);
+}
+
+/* Combined utilities untuk komponen umum */
+.theme-card {
+  background-color: var(--theme-bg-card);
+  border-color: var(--theme-border-primary);
+  box-shadow: var(--theme-shadow-sm);
+}
+
+.theme-card:hover {
+  box-shadow: var(--theme-shadow-md);
+}
+
+.theme-button {
+  background-color: var(--theme-bg-secondary);
+  color: var(--theme-text-primary);
+  border-color: var(--theme-border-primary);
+}
+
+.theme-input {
+  background-color: var(--theme-bg-secondary);
+  color: var(--theme-text-primary);
+  border-color: var(--theme-border-primary);
+}
+
+
+
+/* Smooth transitions untuk theme switching */
+* {
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+
+/* Modal Animation */
+@keyframes modal-in {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.animate-modal-in {
+  animation: modal-in 0.2s ease-out;
+}
+
+@keyframes backdrop-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.fixed.inset-0.z-50 {
+  animation: backdrop-in 0.2s ease-out;
+}
+
+/* ========== ANT DESIGN TABLE THEMING ========== */
+.ant-table {
+  background: transparent !important;
+  color: var(--theme-text-primary) !important;
+}
+
+.ant-table-thead > tr > th {
+  background: var(--theme-bg-secondary) !important;
+  color: var(--theme-text-secondary) !important;
+  border-bottom: 1px solid var(--theme-border-primary) !important;
+  font-weight: 500 !important;
+  font-size: 13px !important;
+}
+
+.ant-table-tbody > tr > td {
+  background: var(--theme-bg-card) !important;
+  color: var(--theme-text-primary) !important;
+  border-bottom: 1px solid var(--theme-border-primary) !important;
+}
+
+.ant-table-tbody > tr:hover > td {
+  background: var(--theme-bg-hover) !important;
+}
+
+.ant-table-tbody > tr.ant-table-row-selected > td {
+  background: var(--theme-bg-active) !important;
+}
+
+/* Checkbox styling */
+.ant-checkbox-wrapper {
+  color: var(--theme-text-primary) !important;
+}
+
+.ant-checkbox-inner {
+  background-color: var(--theme-bg-secondary) !important;
+  border-color: var(--theme-border-primary) !important;
+}
+
+.ant-checkbox-checked .ant-checkbox-inner {
+  background-color: var(--theme-emerald-500) !important;
+  border-color: var(--theme-emerald-500) !important;
+}
+
+.ant-checkbox:hover .ant-checkbox-inner {
+  border-color: var(--theme-emerald-500) !important;
+}
+
+/* Pagination styling */
+.ant-pagination {
+  color: var(--theme-text-primary) !important;
+}
+
+.ant-pagination-item {
+  background-color: var(--theme-bg-secondary) !important;
+  border-color: var(--theme-border-primary) !important;
+}
+
+.ant-pagination-item a {
+  color: var(--theme-text-primary) !important;
+}
+
+.ant-pagination-item:hover {
+  border-color: var(--theme-emerald-500) !important;
+}
+
+.ant-pagination-item:hover a {
+  color: var(--theme-emerald-500) !important;
+}
+
+.ant-pagination-item-active {
+  background-color: var(--theme-emerald-500) !important;
+  border-color: var(--theme-emerald-500) !important;
+}
+
+.ant-pagination-item-active a {
+  color: white !important;
+}
+
+.ant-pagination-prev button,
+.ant-pagination-next button {
+  color: var(--theme-text-primary) !important;
+  background-color: var(--theme-bg-secondary) !important;
+  border-color: var(--theme-border-primary) !important;
+}
+
+.ant-pagination-prev:hover button,
+.ant-pagination-next:hover button {
+  color: var(--theme-emerald-500) !important;
+  border-color: var(--theme-emerald-500) !important;
+}
+
+.ant-pagination-options {
+  color: var(--theme-text-primary) !important;
+}
+
+/* Select dropdown in pagination */
+.ant-select-selector {
+  background-color: var(--theme-bg-secondary) !important;
+  border-color: var(--theme-border-primary) !important;
+  color: var(--theme-text-primary) !important;
+}
+
+.ant-select-arrow {
+  color: var(--theme-text-secondary) !important;
+}
+
+.ant-select:hover .ant-select-selector {
+  border-color: var(--theme-emerald-500) !important;
+}
+
+.ant-select-focused .ant-select-selector {
+  border-color: var(--theme-emerald-500) !important;
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.1) !important;
+}
+
+/* Input & Search styling */
+.ant-input,
+.ant-input-affix-wrapper {
+  background-color: var(--theme-bg-secondary) !important;
+  border-color: var(--theme-border-primary) !important;
+  color: var(--theme-text-primary) !important;
+  font-weight: 500; 
+  font-size: 0.9rem !important;
+}
+
+.ant-input::placeholder,
+.ant-input-affix-wrapper input::placeholder {
+  color: var(--theme-text-tertiary) !important;
+  font-weight: 500 !important; 
+  font-size: 0.9rem !important;
+}
+.ant-select-selection-placeholder {
+  font-weight: 500 !important;
+  font-size: 0.9rem !important;
+}
+
+.ant-select-selection-item {
+  font-weight: 500 !important;
+  font-size: 0.9rem !important;
+}
+
+
+.ant-input-prefix {
+  color: var(--theme-text-secondary) !important;
+  
+}
+
+.ant-input:hover,
+.ant-input-affix-wrapper:hover {
+  border-color: var(--theme-emerald-500) !important;
+}
+
+.ant-input:focus,
+.ant-input-affix-wrapper:focus,
+.ant-input-affix-wrapper-focused {
+  border-color: var(--theme-emerald-500) !important;
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.1) !important;
+}
+
+/* Dropdown menu styling */
+.ant-select-dropdown {
+  background-color: var(--theme-bg-secondary) !important;
+  border: 1px solid var(--theme-border-primary) !important;
+}
+
+.ant-select-item {
+  color: var(--theme-text-primary) !important;
+}
+
+.ant-select-item-option-selected {
+  background-color: var(--theme-bg-hover) !important;
+  color: var(--theme-emerald-500) !important;
+}
+
+.ant-select-item-option:hover {
+  background-color: var(--theme-bg-hover) !important;
+}
+
+.ant-select-item-option-active {
+  background-color: var(--theme-bg-hover) !important;
+}
+
+/* Button theming */
+.ant-btn {
+  border-color: var(--theme-border-primary) !important;
+}
+
+.ant-btn-text {
+  color: var(--theme-text-secondary) !important;
+}
+
+.ant-btn-text:hover {
+  color: var(--theme-text-primary) !important;
+  background-color: var(--theme-bg-hover) !important;
+}
+
+/* Tag theming */
+.ant-tag {
+  background-color: var(--theme-bg-tertiary) !important;
+  border-color: var(--theme-border-primary) !important;
+  color: var(--theme-text-secondary) !important;
+}
+
+/* Empty state */
+.ant-empty-description {
+  color: var(--theme-text-secondary) !important;
+}
+
+/* ========== ANT DESIGN DATEPICKER THEMING ========== */
+
+/* DatePicker & RangePicker Input */
+.ant-picker {
+  background-color: var(--theme-bg-secondary) !important;
+  border-color: var(--theme-border-primary) !important;
+  color: var(--theme-text-primary) !important;
+}
+
+.ant-picker:hover {
+  border-color: var(--theme-emerald-500) !important;
+}
+
+.ant-picker-focused {
+  border-color: var(--theme-emerald-500) !important;
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.1) !important;
+}
+
+.ant-picker input {
+  color: var(--theme-text-primary) !important;
+}
+
+.ant-picker input::placeholder {
+  color: var(--theme-text-tertiary) !important;
+}
+
+/* DatePicker Icons */
+.ant-picker-suffix,
+.ant-picker-separator {
+  color: var(--theme-text-secondary) !important;
+}
+
+.ant-picker-clear {
+  background-color: var(--theme-bg-secondary) !important;
+  color: var(--theme-text-secondary) !important;
+}
+
+/* DatePicker Dropdown Panel */
+.ant-picker-dropdown,
+.theme-date-picker-dropdown {
+  background-color: var(--theme-bg-secondary) !important;
+}
+
+.ant-picker-panel-container {
+  background-color: var(--theme-bg-secondary) !important;
+  border: 1px solid var(--theme-border-primary) !important;
+  box-shadow: var(--theme-shadow-lg) !important;
+}
+
+.ant-picker-panel {
+  background-color: var(--theme-bg-secondary) !important;
+  border: none !important;
+}
+
+/* DatePicker Header */
+.ant-picker-header {
+  background-color: var(--theme-bg-secondary) !important;
+  border-bottom: 1px solid var(--theme-border-primary) !important;
+  color: var(--theme-text-primary) !important;
+}
+
+.ant-picker-header-view button {
+  color: var(--theme-text-primary) !important;
+}
+
+.ant-picker-header-view button:hover {
+  color: var(--theme-emerald-500) !important;
+}
+
+.ant-picker-header button {
+  color: var(--theme-text-secondary) !important;
+}
+
+.ant-picker-header button:hover {
+  color: var(--theme-emerald-500) !important;
+}
+
+/* DatePicker Body */
+.ant-picker-body {
+  background-color: var(--theme-bg-secondary) !important;
+}
+
+.ant-picker-content {
+  background-color: var(--theme-bg-secondary) !important;
+}
+
+.ant-picker-content th {
+  color: var(--theme-text-secondary) !important;
+}
+
+/* DatePicker Cells */
+.ant-picker-cell {
+  color: var(--theme-text-primary) !important;
+}
+
+.ant-picker-cell:hover:not(.ant-picker-cell-selected):not(.ant-picker-cell-disabled) .ant-picker-cell-inner {
+  background-color: var(--theme-bg-hover) !important;
+}
+
+.ant-picker-cell-in-view {
+  color: var(--theme-text-primary) !important;
+}
+
+.ant-picker-cell-disabled {
+  color: var(--theme-text-muted) !important;
+}
+
+.ant-picker-cell-disabled::before {
+  background-color: transparent !important;
+}
+
+/* Selected Date */
+.ant-picker-cell-selected .ant-picker-cell-inner {
+  background-color: var(--theme-emerald-500) !important;
+  color: white !important;
+}
+
+.ant-picker-cell-in-range::before {
+  background-color: rgba(16, 185, 129, 0.1) !important;
+}
+
+.ant-picker-cell-range-start .ant-picker-cell-inner,
+.ant-picker-cell-range-end .ant-picker-cell-inner {
+  background-color: var(--theme-emerald-500) !important;
+  color: white !important;
+}
+
+/* Today */
+.ant-picker-cell-today .ant-picker-cell-inner::before {
+  border-color: var(--theme-emerald-500) !important;
+}
+
+/* Footer */
+.ant-picker-footer {
+  background-color: var(--theme-bg-secondary) !important;
+  border-top: 1px solid var(--theme-border-primary) !important;
+}
+
+.ant-picker-now-btn {
+  color: var(--theme-emerald-500) !important;
+}
+
+.ant-picker-now-btn:hover {
+  color: var(--theme-emerald-600) !important;
+}
+
+.ant-picker-today-btn {
+  color: var(--theme-emerald-500) !important;
+}
+
+.ant-picker-today-btn:hover {
+  color: var(--theme-emerald-600) !important;
+}
+
+/* Time Panel */
+.ant-picker-time-panel {
+  background-color: var(--theme-bg-secondary) !important;
+  border-left: 1px solid var(--theme-border-primary) !important;
+}
+
+.ant-picker-time-panel-column {
+  background-color: var(--theme-bg-secondary) !important;
+}
+
+.ant-picker-time-panel-cell {
+  color: var(--theme-text-primary) !important;
+}
+
+.ant-picker-time-panel-cell:hover {
+  background-color: var(--theme-bg-hover) !important;
+}
+
+.ant-picker-time-panel-cell-selected {
+  background-color: rgba(16, 185, 129, 0.1) !important;
+  color: var(--theme-emerald-500) !important;
+}
+
+/* Range Picker specific */
+.ant-picker-range {
+  background-color: var(--theme-bg-secondary) !important;
+  border-color: var(--theme-border-primary) !important;
+}
+
+.ant-picker-range .ant-picker-active-bar {
+  background-color: var(--theme-emerald-500) !important;
+}
+
+.ant-picker-range-separator {
+  color: var(--theme-text-secondary) !important;
+}
+
+/* Preset Ranges */
+.ant-picker-ranges {
+  background-color: var(--theme-bg-secondary) !important;
+  border-bottom: 1px solid var(--theme-border-primary) !important;
+}
+
+.ant-picker-preset > .ant-tag {
+  background-color: var(--theme-bg-tertiary) !important;
+  border-color: var(--theme-border-primary) !important;
+  color: var(--theme-text-primary) !important;
+}
+
+.ant-picker-preset > .ant-tag:hover {
+  border-color: var(--theme-emerald-500) !important;
+  color: var(--theme-emerald-500) !important;
+}
+
+/* OK Button */
+.ant-picker-ok button {
+  background-color: var(--theme-emerald-500) !important;
+  border-color: var(--theme-emerald-500) !important;
+  color: white !important;
+}
+
+.ant-picker-ok button:hover {
+  background-color: var(--theme-emerald-600) !important;
+  border-color: var(--theme-emerald-600) !important;
+}
+
+/* Dropdown Arrow */
+.ant-picker-dropdown .ant-picker-dropdown-range {
+  background-color: var(--theme-bg-secondary) !important;
+}
+
+/* Year/Month/Decade Panel */
+.ant-picker-year-panel,
+.ant-picker-month-panel,
+.ant-picker-decade-panel {
+  background-color: var(--theme-bg-secondary) !important;
+}
+
+.ant-picker-year-panel .ant-picker-cell-inner,
+.ant-picker-month-panel .ant-picker-cell-inner,
+.ant-picker-decade-panel .ant-picker-cell-inner {
+  color: var(--theme-text-primary) !important;
+}
+
+.ant-picker-year-panel .ant-picker-cell:hover .ant-picker-cell-inner,
+.ant-picker-month-panel .ant-picker-cell:hover .ant-picker-cell-inner,
+.ant-picker-decade-panel .ant-picker-cell:hover .ant-picker-cell-inner {
+  background-color: var(--theme-bg-hover) !important;
+}
+
+.ant-card {
+  background-color: var(--theme-bg-card) !important;
+  border-color: var(--theme-border-primary) !important;
+  color: var(--theme-text-primary) !important;
+}
+
+.ant-card-head {
+  background-color: var(--theme-bg-secondary) !important;
+  border-bottom: 1px solid var(--theme-border-primary) !important;
+  color: var(--theme-text-primary) !important;
+}
+
+.ant-card-head-title {
+  color: var(--theme-text-primary) !important;
+}
+
+.ant-card-body {
+  background-color: var(--theme-bg-card) !important;
+  color: var(--theme-text-primary) !important;
+}
+
+.ant-card-bordered {
+  border-color: var(--theme-border-primary) !important;
+}
+
+.ant-card-hoverable:hover {
+  box-shadow: var(--theme-shadow-md) !important;
+  border-color: var(--theme-border-focus) !important;
+}
+
+.ant-card-actions {
+  background-color: var(--theme-bg-secondary) !important;
+  border-top: 1px solid var(--theme-border-primary) !important;
+}
+
+.ant-card-actions > li {
+  color: var(--theme-text-secondary) !important;
+  border-right: 1px solid var(--theme-border-primary) !important;
+}
+
+.ant-card-actions > li:hover {
+  color: var(--theme-emerald-500) !important;
+}
+
+.ant-card-meta-title {
+  color: var(--theme-text-primary) !important;
+}
+
+.ant-card-meta-description {
+  color: var(--theme-text-secondary) !important;
+}
+
+.ant-card-extra {
+  color: var(--theme-text-secondary) !important;
+}
+
+/* Card Grid */
+.ant-card-grid {
+  background-color: var(--theme-bg-card) !important;
+  border: 1px solid var(--theme-border-primary) !important;
+}
+
+.ant-card-grid:hover {
+  background-color: var(--theme-bg-hover) !important;
+  box-shadow: var(--theme-shadow-sm) !important;
+}
+
+/* Card Loading */
+.ant-card-loading-content {
+  background-color: var(--theme-bg-secondary) !important;
+}
+
+.ant-card-loading-block {
+  background: linear-gradient(90deg, 
+    var(--theme-bg-tertiary) 25%, 
+    var(--theme-bg-hover) 37%, 
+    var(--theme-bg-tertiary) 63%) !important;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    max-height: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    max-height: 500px;
+    transform: translateY(0);
+  }
+}
+
